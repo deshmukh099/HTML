@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forms in HTML</title>
+    
+</head>
+<body>
+    <h1>Forms in HTML</h1>
+    <form action="/submit.php">
+        <div>
+            <label for="name">Name</label>
+            <input type="text" placeholder="Enter Name" required>
+        </div>
+        <br>    
+        <div>
+            <label for="phone">Phone</label>
+            <input type="tel" placeholder="Enter Phone No" required>
+        </div>
+        <br>
+        <div>
+            <label for="email">Email</label>
+            <input type="email" placeholder="Enter Email" required>
+        </div>
+        <br>
+        <div>
+            <label for="password">Password</label>
+            <input type="password" placeholder="Enter Password" required>
+        </div>
+        <br>
+        <div>
+            <label for="date">DOB</label>
+            <input type="date" required>
+        </div>
+        <br>
+        <div>
+            <label for="gender">Gender</label>
+            <select id="gender" required>
+                <option value=" " disabled selected>Select Gender</option>
+                <option value="male">Male</option>
+                <option value="female">Female</option>
+                <option value="other">Other</option>
+            </select>
+        </div>
+        <br>
+        <div>
+            <p>Subscription Plan</p>
+            <input id="basic" type="radio" name="subscription" value="basic">
+            <label for="basic">Basic</label>
+            
+            <input id="premium" type="radio" name="subscription" value="premium">
+            <label for="premium">Premium</label>
+            
+            <input id="vip" type="radio" name="subscription" value="vip">
+            <label for="vip">VIP</label>
+        </div>
+        <br>
+        <div>
+            <input id="terms" type="checkbox" required>
+            <label for="terms">I agree to the terms and conditions</label>
+        </div>
+        <br>
+        <div>
+            <label for="comments">Comments</label>
+            <textarea name="comments" id="comments" placeholder="Enter your comments" rows="4"></textarea>
+        </div>
+        <br>
+        <div>
+            <button type="submit">Submit</button>
+        </div>
+    </form>
+</body>
+</html>
